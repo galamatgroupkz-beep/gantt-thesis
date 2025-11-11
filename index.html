@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Master's Thesis Project Management</title>
+    <title>Master's Thesis</title>
     <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
     <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
@@ -97,7 +97,6 @@
             { name: 'Mar 2026', days: 31 },
             { name: 'Apr 2026', days: 30 },
         ];
-
         const exportToCSV = () => {
             const headers = ['Task ID', 'Task Name', 'Start Date', 'End Date', 'Duration (days)', 'Progress %', 'Phase'];
             const rows = ganttTasks.map(task =>
@@ -427,17 +426,14 @@
                                     <p className="text-sm text-gray-600">
                                         <strong>Critical Path (Realistic):</strong> A → C → E → F → G → H (166 days)
                                     </p>
-                                    <p className="text-sm text-gray-600 mt-1">
-                                        This is the longest path through the network and determines the minimum project duration. Any delay in activities on the critical path will delay the entire project.
-                                    </p>
                                 </div>
                             </div>
                         )}
                     </div>
 
                     <div className="mt-6 text-center text-sm text-gray-600">
-                        <p>© 2025 Alexandr Lopukhov | Master's Thesis Project Management</p>
-                        <p className="mt-1">Public Health 681 - Fall 2024, MPH Class 2025</p>
+                        <p>© 2025 Alexandr Lopukhov </p>
+                        <p className="mt-1">Public Health - Fall 2025, MPH Class 2025</p>
                     </div>
                 </div>
             </div>
